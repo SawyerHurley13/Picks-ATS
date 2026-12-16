@@ -156,11 +156,6 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<pre><code>Warning in left_join(., games %&gt;% select(game_id, week, team_home, team_away, : Detected an unexpected many-to-many relationship between `x` and `y`.
-ℹ Row 1900 of `x` matches multiple rows in `y`.
-ℹ Row 1 of `y` matches multiple rows in `x`.
-ℹ If a many-to-many relationship is expected, set `relationship =
-  "many-to-many"` to silence this warning.</code></pre>
 <div style="margin-bottom: 20px;">
 <p><label for="week-select"><strong>Select Week: </strong></label> <select id="week-select" onchange="showWeek(this.value)"> <option value="week-1">Week 1</option> <option value="week-2">Week 2</option> <option value="week-3">Week 3</option> <option value="week-4">Week 4</option> <option value="week-5">Week 5</option> <option value="week-6">Week 6</option> <option value="week-7">Week 7</option> <option value="week-8">Week 8</option> <option value="week-9">Week 9</option> <option value="week-10">Week 10</option> <option value="week-11">Week 11</option> <option value="week-12">Week 12</option> <option value="week-13">Week 13</option> <option value="week-14">Week 14</option> </select></p>
 </div>
@@ -5512,41 +5507,9 @@ Week 14
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">SF at LAC</td>
-<td style="text-align: right;">10.5</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">MIN</td>
-<td style="text-align: left;">NE</td>
-<td style="text-align: left;">MIN</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">MIN</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">NE</td>
-<td style="text-align: left;">NE</td>
-<td style="text-align: left;">MIN</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">KC at CIN</td>
 <td style="text-align: right;">2.5</td>
 <td style="text-align: left;">CIN</td>
-<td style="text-align: left;">KC</td>
-<td style="text-align: left;"><strong>CIN</strong></td>
-<td style="text-align: left;">KC</td>
-<td style="text-align: left;">KC</td>
-<td style="text-align: left;">CIN</td>
-<td style="text-align: left;"><strong>KC</strong></td>
-<td style="text-align: left;">CIN</td>
-<td style="text-align: left;">KC</td>
-<td style="text-align: left;">KC</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">SEA at PHI</td>
-<td style="text-align: right;">11.5</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">KC</td>
 <td style="text-align: left;"><strong>CIN</strong></td>
 <td style="text-align: left;">KC</td>
@@ -5576,41 +5539,9 @@ Week 14
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CHI at BUF</td>
-<td style="text-align: right;">-3.0</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">CLE</td>
-<td style="text-align: left;">CLE</td>
-<td style="text-align: left;"><strong>CLE</strong></td>
-<td style="text-align: left;">CLE</td>
-<td style="text-align: left;">CLE</td>
-<td style="text-align: left;"><strong>CLE</strong></td>
-<td style="text-align: left;">CLE</td>
-<td style="text-align: left;">CLE</td>
-<td style="text-align: left;">ATL</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">TEN at DET</td>
 <td style="text-align: right;">-8.0</td>
 <td style="text-align: left;">TEN</td>
-<td style="text-align: left;">DET</td>
-<td style="text-align: left;"><strong>DET</strong></td>
-<td style="text-align: left;"><strong>DET</strong></td>
-<td style="text-align: left;">DET</td>
-<td style="text-align: left;">DET</td>
-<td style="text-align: left;"><strong>DET</strong></td>
-<td style="text-align: left;">DET</td>
-<td style="text-align: left;"><strong>DET</strong></td>
-<td style="text-align: left;"><strong>DET</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">MIA at GB</td>
-<td style="text-align: right;">-13.5</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">DET</td>
 <td style="text-align: left;"><strong>DET</strong></td>
 <td style="text-align: left;"><strong>DET</strong></td>
@@ -5640,41 +5571,9 @@ Week 14
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">IND at TEN</td>
-<td style="text-align: right;">1.0</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">CHI</td>
-<td style="text-align: left;">MIA</td>
-<td style="text-align: left;"><strong>CHI</strong></td>
-<td style="text-align: left;">CHI</td>
-<td style="text-align: left;">CHI</td>
-<td style="text-align: left;"><strong>CHI</strong></td>
-<td style="text-align: left;">MIA</td>
-<td style="text-align: left;">CHI</td>
-<td style="text-align: left;">CHI</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">DEN at NYJ</td>
 <td style="text-align: right;">2.5</td>
 <td style="text-align: left;">NYJ</td>
-<td style="text-align: left;"><strong>DEN</strong></td>
-<td style="text-align: left;">DEN</td>
-<td style="text-align: left;">DEN</td>
-<td style="text-align: left;">DEN</td>
-<td style="text-align: left;">NYJ</td>
-<td style="text-align: left;"><strong>DEN</strong></td>
-<td style="text-align: left;">NYJ</td>
-<td style="text-align: left;">DEN</td>
-<td style="text-align: left;">NYJ</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">CLE at NYG</td>
-<td style="text-align: right;">-2.5</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;"><strong>DEN</strong></td>
 <td style="text-align: left;">DEN</td>
 <td style="text-align: left;">DEN</td>
@@ -5704,41 +5603,9 @@ Week 14
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">BAL at PIT</td>
-<td style="text-align: right;">-2.5</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">PHI</td>
-<td style="text-align: left;"><strong>PHI</strong></td>
-<td style="text-align: left;">PHI</td>
-<td style="text-align: left;">PHI</td>
-<td style="text-align: left;">PHI</td>
-<td style="text-align: left;">PHI</td>
-<td style="text-align: left;">PHI</td>
-<td style="text-align: left;">PHI</td>
-<td style="text-align: left;">PHI</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">HOU at WAS</td>
 <td style="text-align: right;">2.5</td>
 <td style="text-align: left;">WAS</td>
-<td style="text-align: left;">HOU</td>
-<td style="text-align: left;">WAS</td>
-<td style="text-align: left;">HOU</td>
-<td style="text-align: left;">HOU</td>
-<td style="text-align: left;">HOU</td>
-<td style="text-align: left;">HOU</td>
-<td style="text-align: left;">WAS</td>
-<td style="text-align: left;">HOU</td>
-<td style="text-align: left;">HOU</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">NO at TB</td>
-<td style="text-align: right;">-6.5</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">HOU</td>
 <td style="text-align: left;">WAS</td>
 <td style="text-align: left;">HOU</td>
@@ -5768,41 +5635,9 @@ Week 14
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">ATL at WAS</td>
-<td style="text-align: right;">-5.5</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">CAR</td>
-<td style="text-align: left;"><strong>CAR</strong></td>
-<td style="text-align: left;">CAR</td>
-<td style="text-align: left;">NO</td>
-<td style="text-align: left;">NO</td>
-<td style="text-align: left;">CAR</td>
-<td style="text-align: left;">CAR</td>
-<td style="text-align: left;">CAR</td>
-<td style="text-align: left;"><strong>CAR</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">TB at BAL</td>
 <td style="text-align: right;">-2.5</td>
 <td style="text-align: left;">TB</td>
-<td style="text-align: left;">TB</td>
-<td style="text-align: left;">TB</td>
-<td style="text-align: left;"><strong>TB</strong></td>
-<td style="text-align: left;">TB</td>
-<td style="text-align: left;">BAL</td>
-<td style="text-align: left;">BAL</td>
-<td style="text-align: left;">BAL</td>
-<td style="text-align: left;">BAL</td>
-<td style="text-align: left;">BAL</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">CIN at CAR</td>
-<td style="text-align: right;">3.5</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">TB</td>
 <td style="text-align: left;">TB</td>
 <td style="text-align: left;"><strong>TB</strong></td>
@@ -5832,41 +5667,9 @@ Week 14
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">JAX at HOU</td>
-<td style="text-align: right;">-3.0</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><strong>LV</strong></td>
-<td style="text-align: left;"><strong>LV</strong></td>
-<td style="text-align: left;">LV</td>
-<td style="text-align: left;">LAC</td>
-<td style="text-align: left;">LAC</td>
-<td style="text-align: left;">LV</td>
-<td style="text-align: left;">LV</td>
-<td style="text-align: left;">LV</td>
-<td style="text-align: left;"><strong>LV</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">LAR at SF</td>
 <td style="text-align: right;">-6.0</td>
 <td style="text-align: left;">SF</td>
-<td style="text-align: left;">SF</td>
-<td style="text-align: left;">SF</td>
-<td style="text-align: left;">SF</td>
-<td style="text-align: left;">LAR</td>
-<td style="text-align: left;">LAR</td>
-<td style="text-align: left;">SF</td>
-<td style="text-align: left;">SF</td>
-<td style="text-align: left;">SF</td>
-<td style="text-align: left;">LAR</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">NYJ at ARI</td>
-<td style="text-align: right;">4.5</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">SF</td>
 <td style="text-align: left;">SF</td>
 <td style="text-align: left;">SF</td>
@@ -5896,41 +5699,9 @@ Week 14
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">DEN at LV</td>
-<td style="text-align: right;">6.5</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">SEA</td>
-<td style="text-align: left;">SEA</td>
-<td style="text-align: left;">NYG</td>
-<td style="text-align: left;">SEA</td>
-<td style="text-align: left;">NYG</td>
-<td style="text-align: left;">SEA</td>
-<td style="text-align: left;">SEA</td>
-<td style="text-align: left;">NYG</td>
-<td style="text-align: left;">NYG</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">BUF at GB</td>
 <td style="text-align: right;">2.5</td>
 <td style="text-align: left;">BUF</td>
-<td style="text-align: left;">GB</td>
-<td style="text-align: left;">BUF</td>
-<td style="text-align: left;">GB</td>
-<td style="text-align: left;">BUF</td>
-<td style="text-align: left;">GB</td>
-<td style="text-align: left;">BUF</td>
-<td style="text-align: left;">GB</td>
-<td style="text-align: left;"><strong>BUF</strong></td>
-<td style="text-align: left;"><strong>GB</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">DAL at LAR</td>
-<td style="text-align: right;">-3.5</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">GB</td>
 <td style="text-align: left;">BUF</td>
 <td style="text-align: left;">GB</td>
@@ -5947,22 +5718,6 @@ Week 14
 <td style="text-align: left;">PIT at JAX</td>
 <td style="text-align: right;">-6.5</td>
 <td style="text-align: left;">JAX</td>
-<td style="text-align: left;">JAX</td>
-<td style="text-align: left;">JAX</td>
-<td style="text-align: left;"><strong>PIT</strong></td>
-<td style="text-align: left;">JAX</td>
-<td style="text-align: left;">JAX</td>
-<td style="text-align: left;">JAX</td>
-<td style="text-align: left;">JAX</td>
-<td style="text-align: left;">PIT</td>
-<td style="text-align: left;">JAX</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">DET at MIN</td>
-<td style="text-align: right;">-4.5</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">JAX</td>
 <td style="text-align: left;">JAX</td>
 <td style="text-align: left;"><strong>PIT</strong></td>
